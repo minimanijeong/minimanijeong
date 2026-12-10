@@ -2,6 +2,8 @@
 
 정형 데이터 생성 모델을 연구했고, 데이터 수집부터 분석·LLM·대시보드까지 이어지는 AI 시스템을 만듭니다.
 
+포트폴리오: https://claude.ai/artifact/1FTJ4SbH7AqgTvmwdz3KfX
+
 - 인공지능학 석사 (2026) · 확률론적 AI와 생성 모델
 - 관심 분야: Tabular data synthesis, GAN, LLM 응용, 합성 데이터 품질 평가
 
